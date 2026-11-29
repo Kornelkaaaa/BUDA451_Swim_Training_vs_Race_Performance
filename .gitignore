@@ -1,0 +1,65 @@
+# ---------- Python environment ----------
+.venv/
+venv/
+env/
+ENV/
+.env
+.python-version
+conda-env/
+.pyc
+# ---------- Python cache / build ----------
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+*-checkpoint.ipynb
+
+# ---------- Private personal data (see README > Privacy) ----------
+data/
+raw/
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.gz
+*.fit
+*.gpx
+*.tcx
+export.xml
+export_cda.xml
+apple_health_export/
+polar*/
+progression_raw.txt
+~$*
+
+# ---------- Notebook / script outputs not meant for the repo ----------
+output/
+outputs/
+*.log
+*.tmp
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
+
+# ---------- Editors ----------
+.vscode/
+.idea/
+*.swp
+*~
